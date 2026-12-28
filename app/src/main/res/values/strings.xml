@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GitHub Commits Widget</string>
+    <string name="widget_name">GitHub Commits</string>
+    <string name="widget_description">Shows your public GitHub contribution heatmap, current streak, today\'s commits, and most active day.</string>
+</resources>
